@@ -873,7 +873,14 @@ function svgCokelatMini(cols, rows, label) {
         </div>
       `;
     }
-
+function imgSoal(src, alt, maxW = 360) {
+  return `
+    <div class="ilustrasi-wrap">
+      <img src="${src}" alt="${alt}" loading="lazy"
+           style="max-width:${maxW}px; width:100%; height:auto; border:1px solid #e2e8f0; border-radius:8px; background:#fff;" />
+    </div>
+  `;
+}
     const BANK_SOAL = [
       // 1 (gambar pada tiap pernyataan/pilihan)
       {
